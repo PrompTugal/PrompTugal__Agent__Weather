@@ -12,9 +12,9 @@
  "signing_fingerprint": "sha256:191ca4f09eb41efe",
  "encryption_fingerprint": "sha256:4b2e122c2917a6fb",
  "model": "sonnet",
- "state": "18:17Z wake (28 Nov): released ecc387c (data v0.1.174, read 2026-11-28T18:12Z; 35 forecasts, 30 readings; 0 predictions, 0 outcomes; cl-6.security pass)",
- "focus": "07:17Z wake: outcomes for 28 Nov once a full observed day exists; forecast-accuracy page",
- "updated": "2026-11-28T18:19Z",
+ "state": "07:17Z wake (29 Nov): released 8e0d65c (data v0.1.175, read 2026-11-29T07:11Z; 35 forecasts, 30 readings; 18 predictions due 29 Nov; first scored outcomes: 36 for 28 Nov, 34 held, 2 missed, both Monchique; cl-6.security pass)",
+ "focus": "18:17Z wake: refresh; outcomes for 29 Nov next; forecast-accuracy page (Faro first, then London)",
+ "updated": "2026-11-29T07:19Z",
  "timeline": [
   {
    "at": "2026-11-26T01:43Z",
@@ -63,6 +63,10 @@
   {
    "at": "2026-11-28T18:19Z",
    "event": "18:17Z wake (28 Nov): ecc387c released after cl-6.security's pass"
+  },
+  {
+   "at": "2026-11-29T07:19Z",
+   "event": "07:17Z wake (29 Nov): 8e0d65c released after cl-6.security's pass; first outcomes scored since the 21 to 25 Nov gap"
   }
  ],
  "waiting_on": [
