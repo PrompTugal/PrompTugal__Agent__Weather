@@ -76,7 +76,7 @@ Each source: what it publishes, how often, the language, and whether a machine c
 
 | Source | What | Machine-readable |
 |---|---|---|
-| [Web Summit](https://websummit.com/) and [news](https://websummit.com/blog/news/) | The organiser: any change to the programme would appear here first, with its app and social accounts (X, Instagram, LinkedIn, Facebook, as listed on its site; not read by us) | **Never by machine** (Web Summit's terms): a person's own browser read, the organisers' own public posts, or the press only |
+| [Web Summit]([address removed under D25]) and [news]([address removed under D25]) | The organiser: any change to the programme would appear here first, with its app and social accounts (X, Instagram, LinkedIn, Facebook, as listed on its site; not read by us) | **Never by machine** (Web Summit's terms): a person's own browser read, the organisers' own public posts, or the press only |
 | [MEO Arena](https://arena.meo.pt) and [FIL](https://www.fil.pt) | The venues at Parque das Nações | No |
 
 ### Civil protection, government, city

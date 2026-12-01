@@ -322,14 +322,14 @@
       "mentions_calamidade": false
     },
     "websummit": {
-      "https://websummit.com/": {
+      "[address removed under D25]": {
         "status": 200,
         "bytes": 385922,
         "weather_words": [
           "weather"
         ]
       },
-      "https://websummit.com/blog/news/": {
+      "[address removed under D25]": {
         "status": 200,
         "bytes": 138238,
         "weather_words": []
