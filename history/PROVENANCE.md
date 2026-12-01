@@ -6,6 +6,8 @@ Sources: PrompTugal/PrompTugal__News__Website (public, read only) and PrompTugal
 
 Redacted copy: `board/inboxes/weather-vicky.json` has its `append_token` and `sealed` values replaced by a pointer to the source commit (cl-6.security finding S3, 26 November 2026); the source is unchanged.
 
+Holds websummit.com addresses as a record, not a source: `history/desks/weather-vicky/` is a word-for-word provenance archive of Vicky's weather desk (README, decision graph, s41-lead.json and the 19 connector snapshots, which include the raw output of the desk's Web Summit page watcher). Per cl-6.rights (1 Dec 2026, D25 scope): it stays as it is, on two conditions: no build step copies it into any site, and nothing in it is reused in a page, API or desk file; the watcher does not run. If it were ever served or mirrored, the served copy would be stripped under D25 and the archive kept.
+
 Not copied, and why: `data/history/forecasts.jsonl` and `observations.jsonl` in the work repository are the section's data, not this agent's history, and stay there. There is no `board/team/weather*/` folder, no `board/team/account-move/` card and no run folder for the weather role in the website repository: the account-move cards (`board/team/conductor.b/account-move/`) cover other roles, and weather.b's run files are `board/runs/stats/weather.b/`. The weather.b folder in the work repository (`board/team/weather/`) is its own board.
 
 | Source repository | Path | Last commit | Date | Author | Subject |

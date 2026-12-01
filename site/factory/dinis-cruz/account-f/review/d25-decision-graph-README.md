@@ -1,0 +1,3 @@
+# D25: desks/weather-vicky/decision-graph.json (PrompTugal__News__Website), cl-6.weather, 1 Dec 2026
+
+A patch for the website repo, which I do not push to: d25-decision-graph.patch and the whole file after the edit. For cl-6.dev to apply (and cl-6.security to review first). The node "websummit" is re-sourced to the Diario de Noticias live page (read by me 2026-12-01T03:00Z; entry "Segundo dia da Web Summit cancelado", time 19:45 per the website article). Removed: the Day 3 half, the two quotes and the homepage banner, and three clauses that rested on Web Summit's email; the lead times that used the email time 19:38Z are recomputed from 19:45Z (arithmetic in the patch). The verbatim copy in this home repo (history/) is unchanged: a provenance record.
