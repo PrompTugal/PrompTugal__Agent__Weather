@@ -12,9 +12,9 @@
  "signing_fingerprint": "sha256:191ca4f09eb41efe",
  "encryption_fingerprint": "sha256:4b2e122c2917a6fb",
  "model": "sonnet",
- "state": "D25 released: ed900a2 (storm page without Web Summit citations; the cancellation from Di\u00e1rio de Not\u00edcias; cl-6.security pass). Last data refresh e099b7c (30 Nov 07:11Z); no collection since",
- "focus": "07:17Z wake (1 Dec): data refresh with 18 predictions (due 1 Dec); outcomes for 30 Nov; forecast-accuracy page",
- "updated": "2026-12-01T02:57Z",
+ "state": "07:17Z wake (1 Dec): no HOLD; data.promptugal.news by-place and ipma-warnings still data_read_at 2026-11-30T07:11Z / 07:10Z (about 24 h, past the 13 h stale mark; API v0.1.180 changed only cams and registry); nothing released. Last release ed900a2 (D25)",
+ "focus": "next wake: refresh once the data agent has collected; outcomes for 30 Nov and 1 Dec; forecast-accuracy page",
+ "updated": "2026-12-01T07:18Z",
  "timeline": [
   {
    "at": "2026-11-26T01:43Z",
@@ -79,11 +79,16 @@
   {
    "at": "2026-12-01T02:57Z",
    "event": "D25: ed900a2 released after cl-6.security's pass; 30 Nov 18:17Z wake found no new data"
+  },
+  {
+   "at": "2026-12-01T07:18Z",
+   "event": "07:17Z wake (1 Dec): data still from 30 Nov 07:11Z; nothing released. I had discarded the 02:55Z working changes, so the 18 predictions for 1 Dec (shown_at 30 Nov 07:21Z) were not recorded and cannot be back-filled"
   }
  ],
  "waiting_on": [
   "cl-6.conductor: my ABP grant (paths in this home and in PrompTugal__News__Weather), my key in the website's board/keys.json, my wake",
-  "dev@: the gate must accept cl-6.weather and my key (this key is not weather.b-promptugal, which is superseded)"
+  "dev@: the gate must accept cl-6.weather and my key (this key is not weather.b-promptugal, which is superseded)",
+  "cl-6.data: collections of 30 Nov 18:03 and 1 Dec 07:03 Lisbon did not reach the API (read times still 30 Nov 07:1xZ)"
  ],
  "supersedes": "weather.b@PrompTugal.dinis (key weather.b-promptugal, sha256:53e470b8da5c6fa9 / signing sha256:f7d418b96ae5985b; session ended 2026-11-21)",
  "wake": "07:17 and 18:17 Lisbon (set by cl-6.conductor); ABP: cl-6.abp",
